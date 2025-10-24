@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Супер Товар — Замов зараз!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔥 Супер Товар дня 🔥</h1>
+      <p>Купи 1 за <strong>130 грн</strong> або 2+ за <strong>120 грн/шт</strong></p>
+    </header>
+
+    <div class="product-card">
+      <img src="product.png" alt="Наш товар" class="product-png" />
+      <h2>Тактичний ніж</h2>
+      <p>Універсальний товар! Замов зараз зі знижкою!</p>
+    </div>
+
+    <form id="orderForm">
+      <h3>Оформлення замовлення</h3>
+
+      <label>ПІБ:</label>
+      <input type="text" id="name" name="name" placeholder="Введіть ПІБ" required />
+
+      <label>Місто:</label>
+      <input type="text" id="city" name="city" placeholder="Ваше місто" required />
+
+      <label>Номер телефону:</label>
+      <input type="tel" id="phone" name="phone" placeholder="+380..." required />
+
+      <label>Кількість:</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1" required />
+
+      <p class="price">Ціна: <span id="price">130</span> грн</p>
+
+      <button type="submit">Замовити зараз</button>
+    </form>
+
+    <footer>
+      <p>© 2025 Твій Магазин — Усі права захищено</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
